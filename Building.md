@@ -30,8 +30,13 @@ Follow the scripts numbers inside the **build/OSX** folder
    save and close the document.
 3. build the JRE
 
-   This step requires Java 13 installed. Run the script and a slimmed down JRE is created to be embedded inside the application
-4. execute the apple script **step_4_buildFinalize.scpt**
+   This step requires Java 13 installed. Run the script **step_3_buildJRE.scpt** and a slimmed down JRE is created to be embedded inside the application
+4. finalize the SPARCK app by executing the apple script **step_4_buildFinalize.scpt**.
+
+   This will create a fully functional SPARCK app.  
+
+Test the app first before continuing.
+
 5. codesign the new app
    
    use **step_5_codeSign.command**
