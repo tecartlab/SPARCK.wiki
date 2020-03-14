@@ -11,7 +11,8 @@ clone this repo and follow the [[installation-instructions|Installation]] for fl
 Follow the scripts numbers inside the **build/OSX** folder
 
 0. Apply the new version and build number inside eclipse.
-1. open Max
+1. Export SPARCK from Max.
+   - open Max
    - open Sparck.maxpat
    - Menu > File > Max Menu
    - Menu > File > Build Collective/Application..
@@ -57,3 +58,35 @@ Test the app first before continuing.
 9. zip the dmg.
 10. upload the zip to the [server](https://github.com/tecartlab/SPARCK/releases).
 
+# Building for WINDOWS
+
+Follow the scripts numbers:
+
+0. Apply the new version and build number inside eclipse.
+1. Export SPARCK from Max.
+   - open Max
+   - open Sparck.maxpat
+   - Menu > File > Max Menu
+   - Menu > File > Build Collective/Application..
+      - press 'Open Script..' and choose **step_1_buildMaxScript.txt**
+      - press 'Build'
+         - choose 'Application' for File Format
+         - save inside the **build/WIN/build** folder and call it **SPARCK.exe**
+2. build the JRE
+
+   This step requires Java 13 installed. Run the script **step_2_buildJRE.bat** and a slimmed down JRE is created 3. Finalize the building of the SPARCK app
+
+   execute **step_3_buildFinalize.bat**  
+   This will create a fully functional SPARCK app.  
+
+Test the app first before continuing.
+
+4. edit the executables properties
+  - start RecourceHacker http://www.angusj.com/resourcehacker/
+  - load SPARCK.exe
+  - go to Version Info -> 1 : 1033
+  - edit the app infos
+  - Compile script (green arrow)
+  - save
+5. create the installer
+  - run the inno script
