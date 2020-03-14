@@ -2,7 +2,7 @@
 
 Follow this instructions up to the point 11: 'make'
 
-(install-opencv-on-mac-osx)[https://deepturf.wordpress.com/2016/08/08/install-opencv-on-mac-osx/]
+[install-opencv-on-mac-osx](https://deepturf.wordpress.com/2016/08/08/install-opencv-on-mac-osx/)
 
 Once the build is done, copy
 
@@ -20,7 +20,7 @@ sparck/java-classes/lib/ folder and rename
 
 now we need to make changes to the Runpath Search path of the dylib.
 
-a nice description can be found (here)[https://blog.krzyzanowskim.com/2018/12/05/rpath-what/]
+a nice description can be found [here](https://blog.krzyzanowskim.com/2018/12/05/rpath-what/)
 
 for this, open the terminal and cd to the **sparck/java-classes/lib** folder
 
@@ -57,7 +57,7 @@ now we have to copy all the opencv libraries into (the newly created folders)
 
 # For Windows
 
-download the desired (installer)[https://sourceforge.net/projects/opencvlibrary/files/]
+download the desired [installer](https://sourceforge.net/projects/opencvlibrary/files/)
 
 unzip and copy
 
