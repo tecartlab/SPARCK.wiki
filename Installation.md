@@ -27,10 +27,12 @@ There are three flavors of SPARCK:
 
    Alternatively you can clone this repository and symlink it to the Max8 package folder. This way you can stay up to date with the development. 
 
-  * For OSX this is simple, just create an alias from where your git SPARCK repo is and link the 'sparck' folder to  your ~/Documents/Max 8/Packages folder.
+  * For OSX this is simple, just create an alias of the 'sparck' folder inside your git SPARCK repo and drop it in  your ~/Documents/Max 8/Packages folder.
 
   * For Windows you need open a 'cmd' window and enter
 
   ```
   mklink /J "C:\Users\<your username>\Documents\Max 8\Packages\sparck" "C:\<your path to this repository>\sparck"
   ```
+
+7. Retart Max and then go to Menu > File > Show Package Manger and search for the SPARCK package and launch it.
