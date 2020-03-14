@@ -84,11 +84,11 @@ Follow the scripts numbers:
 Test the app first before continuing.
 
 4. edit the executables properties
-  - start RecourceHacker http://www.angusj.com/resourcehacker/
-  - load SPARCK.exe
-  - go to Version Info -> 1 : 1033
-  - edit the app infos
-  - Compile script (green arrow)
-  - save
+   - start RecourceHacker http://www.angusj.com/resourcehacker/
+   - load SPARCK.exe
+   - go to Version Info -> 1 : 1033
+   - edit the app infos
+   - Compile script (green arrow)
+   - save
 5. create the installer
-  - run the inno script
+   - run the inno script
