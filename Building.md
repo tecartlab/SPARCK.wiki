@@ -12,13 +12,13 @@ Follow the scripts numbers inside the **build/OSX** folder
 
 0. Apply the new version and build number inside eclipse.
 1. first open Max
-  - open Sparck.maxpat
-  - Menu > File > Max Menu
-  - Menu > File > Build Collective/Application..
-    - press 'Open Script..' and choose 'step_1_buildMaxScript.txt'
-    - press 'Build'
-      - choose 'Application' for File Format
-      - save inside the **build/OSX/build** folder and call it **SPARCK.app**
+   - open Sparck.maxpat
+   - Menu > File > Max Menu
+   - Menu > File > Build Collective/Application..
+      - press 'Open Script..' and choose 'step_1_buildMaxScript.txt'
+      - press 'Build'
+         - choose 'Application' for File Format
+         - save inside the **build/OSX/build** folder and call it **SPARCK.app**
 2. edit the Info file and apply the new version and build numbers.
 3. execute the apple script buildFinalize
 4. codesign the new app
