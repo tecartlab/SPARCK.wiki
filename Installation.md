@@ -12,12 +12,13 @@ There are three flavors of SPARCK:
 ## Instructions for 2. and 3.
 
 1. Download and install [[Max|https://cycling74.com/downloads/]]
-2. Install required packages: Go to Menu > File > Show Package Manger and inside the search bar (upper right corner)
+2. Install required packages: Go to Menu > File > 'Show Package Manger' and inside the search bar (upper right corner)
    1. search for hap -> select and install it.
    2. search for spout (on windows) -> select and install it.
    3. search for  syphon (on OSX) -> select and install it.
    4. search for  Max_Worldmaking_Package  (Windows only) -> select and install it.
-4. install the updated [max-mxj](https://github.com/tecartlab/max-mxj/releases) package. For this you need to go to your ~/Documents/Max 8/Packages and unzip the current release for your operating system.
+   5. search for  gl3  -> select and install it. (Not yet officially supported, but we get there.)
+4. install the updated [max-mxj](https://github.com/tecartlab/max-mxj/releases) package. For this you need to go to your ~/Documents/Max 8/Packages folder and unzip the current release for your operating system into it.
 5. Download and install [Java 13](https://jdk.java.net/). 
    * IMPORTANT: Some of Sparck's java externals/dependencies are compiled with Java13. A consequence is you need to have Java13 installed on your machine, which is the reason you need the updated max-mxj package installed, which overrides Max8 internal mxj package which can only deal with Java8. 
    * On Windows the installation of openJDK13+ also requires editing the registry. Check out the ReadMe of [max-mxj](https://github.com/tecartlab/max-mxj) for detailed instructions.
