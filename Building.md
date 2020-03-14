@@ -28,24 +28,27 @@ Follow the scripts numbers inside the **build/OSX** folder
    - same with **<key>CFBundleVersion</key>**
 
    save and close the document.
-3. execute the apple script **step_3_buildFinalize.scpt**
-4. codesign the new app
+3. build the JRE
+
+   This step requires Java 13 installed. Run the script and a slimmed down JRE is created to be embedded inside the application
+4. execute the apple script **step_4_buildFinalize.scpt**
+5. codesign the new app
    
-   use **step_4_codeSign.command**
-5. open DropDMG
+   use **step_5_codeSign.command**
+6. open DropDMG
    - make sure under Preferences > Configurations > signing: the current codesigning certificate is selected
    - drag and drop the app into the app window
    - simplify the dmg file name
-6. Notarize the dmg. 
+7. Notarize the dmg. 
 
-   use **step_6_notarization.command** - you need to have a apple developer for this and [adjust the settings](NotarizingMaxAppliactions) accordingly  
+   use **step_7_notarization.command** - you need to have a apple developer for this and [adjust the settings](NotarizingMaxAppliactions) accordingly  
    This will take some time (uploading to and notarizing by the apple server)
-7. check the progress. 
+8. check the progress. 
 
-   use **step_7_checkNotarizationStatus.command**. an email arrives once the process has been completed
-8. staple the dmg. 
+   use **step_8_checkNotarizationStatus.command**. an email arrives once the process has been completed
+9. staple the dmg. 
    
-   use **step_8_staple.command**
+   use **step_9_staple.command**
 9. zip the dmg.
 10. upload the zip to the [server](https://github.com/tecartlab/SPARCK/releases).
 
