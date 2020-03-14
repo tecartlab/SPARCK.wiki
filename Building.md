@@ -74,7 +74,9 @@ Follow the scripts numbers:
          - save inside the **build/WIN/build** folder and call it **SPARCK.exe**
 2. build the JRE
 
-   This step requires Java 13 installed. Run the script **step_2_buildJRE.bat** and a slimmed down JRE is created 3. Finalize the building of the SPARCK app
+   This step requires Java 13 installed. Run the script **step_2_buildJRE.bat** and a slimmed down JRE is created 
+
+3. Finalize the building of the SPARCK app
 
    execute **step_3_buildFinalize.bat**  
    This will create a fully functional SPARCK app.  
