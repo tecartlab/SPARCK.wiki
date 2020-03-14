@@ -16,13 +16,13 @@ to the
 
 sparck/java-classes/lib/ folder and rename
 
-libopencv_javaXYZ.dylib to opencv_javaXYZ.dylib
+**libopencv_javaXYZ.dylib** to **opencv_javaXYZ.dylib**
 
 now we need to make changes to the Runpath Search path of the dylib.
 
-a nice description can be found here: https://blog.krzyzanowskim.com/2018/12/05/rpath-what/
+a nice description can be found (here)[https://blog.krzyzanowskim.com/2018/12/05/rpath-what/]
 
-for this open, the terminal and cd to the sparck/java-classes/lib folder
+for this, open the terminal and cd to the **sparck/java-classes/lib** folder
 
 enter
 
@@ -36,10 +36,10 @@ in the output you will find at the end something like (maybe multiple of those)
 Load command 42
           cmd LC_RPATH
       cmdsize 40
-         path <path>
+         path <path to a library location>
 ```
 
-we first delete them by providing the complete <path>
+we first delete them by providing the complete <path to a library location>
 
 ```
 install_name_tool -delete_rpath <path> opencv_java420.dylib
@@ -53,13 +53,11 @@ install_name_tool -add_rpath @loader_path/opencv/libs opencv_java420.dylib
 
 now we have to copy all the opencv libraries into (the newly created folders)
 
-sparck/java-classes/lib/opencv/lib
+**sparck/java-classes/lib/opencv/lib**
 
 # For Windows
 
-download the desired installer
-
-https://sourceforge.net/projects/opencvlibrary/files/
+download the desired (installer)[https://sourceforge.net/projects/opencvlibrary/files/]
 
 unzip and copy
 
@@ -67,6 +65,6 @@ unzip and copy
 
 to the
 
-sparck/java-classes/lib/ folder
+**sparck/java-classes/lib/** folder
 
 The opencv_javaXYZ.jar we build for OSX should already be there, otherwise copy this one, too.
