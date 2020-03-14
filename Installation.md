@@ -25,12 +25,12 @@ There are three flavors of SPARCK:
    * On Windows the installation of openJDK13+ also requires editing the registry. Check out the ReadMe of [max-mxj](https://github.com/tecartlab/max-mxj) for detailed instructions.
 6. Installing the [SPARCK package](https://github.com/tecartlab/SPARCK/releases). For this you need to go to your ~/Documents/Max 8/Packages and unzip the current release for your operating system.
 
-For flavor 2. and 3. you can also clone this repository and symlink it to the Max8 package folder. This way you can stay up to date with the development. 
+   Alternatively you can clone this repository and symlink it to the Max8 package folder. This way you can stay up to date with the development. 
 
-* For OSX this is simple, just create an alias from where your git SPARCK repo is and link the 'sparck' folder to  your ~/Documents/Max 8/Packages folder.
+  * For OSX this is simple, just create an alias from where your git SPARCK repo is and link the 'sparck' folder to  your ~/Documents/Max 8/Packages folder.
 
-* For Windows you need open a 'cmd' window and enter
+  * For Windows you need open a 'cmd' window and enter
 
-```
-mklink /J "C:\Users\<your username>\Documents\Max 8\Packages\sparck" "C:\<your path to this repository>\sparck"
-```
+  ```
+  mklink /J "C:\Users\<your username>\Documents\Max 8\Packages\sparck" "C:\<your path to this repository>\sparck"
+  ```
