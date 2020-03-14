@@ -1,0 +1,1 @@
+(c) by Martin Froehlich [maybites](http://maybites.ch)
