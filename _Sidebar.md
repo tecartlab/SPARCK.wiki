@@ -1,3 +1,6 @@
+[[Installation|Installation]]
+[[Building|Building]]
+[[Documentation|Documentation]]
 QueScript  
 [[Introduction|QS-Introduction]]  
 [[Reference|QS-Reference]]  
