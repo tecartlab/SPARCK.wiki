@@ -5,11 +5,11 @@ There are three flavors of SPARCK:
 2. Running the app inside Max. There is no need for a Max license. This is interesting if you want to work with the latest development.
 3. The SPARCK package for creating Max patches based on SPARCK nodes. This allows to use the full power of Max in combination with SPARCK. This requires a Max8 license.
 
-## Instructions for 1.
+## Instructions for flavor 1.
 
 [Releases](https://github.com/tecartlab/SPARCK/releases) exists for Windows 10 and OSX. Download the relevant zip for your operating system and follow the instructions. The Windows installer has no code certificate, you can find here a [tutorial](https://tecartlab.com/tutorials/#/lightbox&slide=2) on how to install it.
 
-## Instructions for 2. and 3.
+## Instructions for flavor 2. and 3.
 
 1. Download and install [[Max|https://cycling74.com/downloads/]]
 2. Install required packages: Go to Menu > File > 'Show Package Manger' and inside the search bar (upper right corner)
