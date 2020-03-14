@@ -4,15 +4,15 @@
 
 2. Once the build is done, copy
 
-⋅⋅⋅You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces (at least one, but we'll use three here to also align the raw Markdown).  
+   You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces (at least one, but we'll use three here to also align the raw Markdown).  
 
    You can have properly indented paragraphs within list items. Notice the blank line above, and the leading spaces (at least one, but we'll use three here to also align the raw Markdown).
 
-  ~/openCV-X.Y.Z/build/bin/opencv-XYZ.jar
+   ~/openCV-X.Y.Z/build/bin/opencv-XYZ.jar  
 
-  and
+   and  
 
-  ~/openCV-X.Y.Z/build/lib/libopencv_javaXYZ.dylib
+   ~/openCV-X.Y.Z/build/lib/libopencv_javaXYZ.dylib  
 
   to the
 
