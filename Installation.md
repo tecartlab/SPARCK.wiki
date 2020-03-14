@@ -13,12 +13,12 @@ There are three flavors of SPARCK:
 
 1. Download and install [[Max|https://cycling74.com/downloads/]]
 2. Install required packages
-  1. Go to Menu > File > Show Package Manger
-    Inside the search bar (upper right corner)
-  2. search for hap -> select and install it.
-  3. search for spout (on windows) -> select and install it.
-  4. search for  syphon (on OSX) -> select and install it.
-  5. search for  Max_Worldmaking_Package  (Windows only) -> select and install it.
+   1. Go to Menu > File > Show Package Manger
+     Inside the search bar (upper right corner)
+   2. search for hap -> select and install it.
+   3. search for spout (on windows) -> select and install it.
+   4. search for  syphon (on OSX) -> select and install it.
+   5. search for  Max_Worldmaking_Package  (Windows only) -> select and install it.
 3. install the updated (max-mxj)[https://github.com/tecartlab/max-mxj] package. For this you need to go to your ~/Documents/Max 8/Packages and unzip the release for your operating system.
 
 For flavor 2. and 3. you can also clone this repository and symlink it to the Max8 package folder. This way you can stay up to date with the development. 
