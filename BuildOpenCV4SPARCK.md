@@ -2,7 +2,7 @@
 
 Follow this instructions up to the point 11: 'make'
 
-https://deepturf.wordpress.com/2016/08/08/install-opencv-on-mac-osx/
+(install-opencv-on-mac-osx)[https://deepturf.wordpress.com/2016/08/08/install-opencv-on-mac-osx/]
 
 Once the build is done, copy
 
@@ -26,24 +26,32 @@ for this open, the terminal and cd to the sparck/java-classes/lib folder
 
 enter
 
+```
 otool -l opencv_java420.dylib
+```
 
 in the output you will find at the end something like (maybe multiple of those)
 
+```
 Load command 42
           cmd LC_RPATH
       cmdsize 40
          path <path>
+```
 
 we first delete them by providing the complete <path>
 
+```
 install_name_tool -delete_rpath <path> opencv_java420.dylib
+```
 
 and then add our custom path, relative to this library:
 
+```
 install_name_tool -add_rpath @loader_path/opencv/libs opencv_java420.dylib
+```
 
-now we have to copy all the opencv library into (the newly created folders)
+now we have to copy all the opencv libraries into (the newly created folders)
 
 sparck/java-classes/lib/opencv/lib
 
@@ -60,3 +68,5 @@ unzip and copy
 to the
 
 sparck/java-classes/lib/ folder
+
+The opencv_javaXYZ.jar we build for OSX should already be there, otherwise copy this one, too.
