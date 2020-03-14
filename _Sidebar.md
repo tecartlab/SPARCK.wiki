@@ -1,6 +1,9 @@
 [[Installation|Installation]]
+
 [[Building|Building]]
+
 [[Documentation|Documentation]]  
+
 * [[QueScript|QS-Introduction]]  
   * [[Reference|QS-Reference]]  
   * {[[Expressions|QS-Expressions]]}  
