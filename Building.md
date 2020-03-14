@@ -11,22 +11,34 @@ clone this repo and follow the [[installation-instructions|Installation]] for fl
 Follow the scripts numbers inside the **build/OSX** folder
 
 0. Apply the new version and build number inside eclipse.
-1. first open Max
+1. open Max
    - open Sparck.maxpat
    - Menu > File > Max Menu
    - Menu > File > Build Collective/Application..
-      - press 'Open Script..' and choose 'step_1_buildMaxScript.txt'
+      - press 'Open Script..' and choose **step_1_buildMaxScript.txt**
       - press 'Build'
          - choose 'Application' for File Format
          - save inside the **build/OSX/build** folder and call it **SPARCK.app**
 2. edit the Info file and apply the new version and build numbers.
-3. execute the apple script buildFinalize
+   
+   You can double click **step_2_editInfo.command** which will open the /bundle/Info.plist file in your favorite text editor. 
+   - go find **<key>CFBundleGetInfoString</key>** and update the version number.
+   - same with **<key>CFBundleLongVersionString</key>** and
+   - same with **<key>CFBundleShortVersionString</key>** and
+   - same with **<key>CFBundleVersion</key>**
+
+   save and close the document.
+3. execute the apple script **step_3_buildFinalize.scpt**
 4. codesign the new app
+   
+   for this double click **step_4_codeSign.command**
 5. open DropDMG
-  - make sure under Preferences > Configurations > signing: the current codesigning certificate is selected
-  - drag and drop the app into the app window
-  - simplify the dmg file name
+   - make sure under Preferences > Configurations > signing: the current codesigning certificate is selected
+   - drag and drop the app into the app window
+   - simplify the dmg file name
 6. notarize the dmg this will take some time (uploading to and notarizing by the apple server)
+   - double click **step_6_notarization.command**
+   you need to have a apple developer for this.
 7. check the progress. an email arrives once the process has been completed
 8. staple the dmg
 9. zip the dmg.
