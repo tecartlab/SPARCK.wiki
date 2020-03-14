@@ -20,8 +20,8 @@ There are three flavors of SPARCK:
    4. search for  syphon (on OSX) -> select and install it.
    5. search for  Max_Worldmaking_Package  (Windows only) -> select and install it.
 4. Download and install [Java 13](https://jdk.java.net/). 
-   IMPORTANT: Some of Sparck's java externals/dependencies are compiled with Java13. A consequence is you need to hava Java13 installed on your machine, which also means you need MXJ max package installed, which overrides Max8 internal mxj package that can only deal with Java 8. 
-  On windows the installation of openJDK13 also requires editing the registry:
+    IMPORTANT: Some of Sparck's java externals/dependencies are compiled with Java13. A consequence is you need to hava Java13 installed on your machine, which also means you need MXJ max package installed, which overrides Max8 internal mxj package that can only deal with Java 8. 
+    On windows the installation of openJDK13 also requires editing the registry:
 5. install the updated [max-mxj](https://github.com/tecartlab/max-mxj/releases) package. For this you need to go to your ~/Documents/Max 8/Packages and unzip the current release for your operating system.
 
 
