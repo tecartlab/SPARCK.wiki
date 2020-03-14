@@ -36,7 +36,7 @@ Follow the scripts numbers inside the **build/OSX** folder
    - make sure under Preferences > Configurations > signing: the current codesigning certificate is selected
    - drag and drop the app into the app window
    - simplify the dmg file name
-6. notarize the dmg this will take some time (uploading to and notarizing by the apple server)
+6. [notarize](NotarizingMaxAppliactions) the dmg this will take some time (uploading to and notarizing by the apple server)
    - double click **step_6_notarization.command**
    you need to have a apple developer for this.
 7. check the progress. an email arrives once the process has been completed
