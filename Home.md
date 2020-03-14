@@ -1,3 +1,7 @@
-Welcome to the Lib_maybitesMXJ.
+Welcome to SPARCK Wiki. In this wiki you will find all relevant information to get you started with
 
-Find more about [[QueScript]]
+[[Installation|Installation]]
+
+[[Building|Building]]
+
+[[Documentation|Documentation]]  
