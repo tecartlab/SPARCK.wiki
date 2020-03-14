@@ -1,24 +1,18 @@
 # For OSX
 
-Follow this instructions up to the point 11: 'make'
+1. Follow this nice [instructions](https://deepturf.wordpress.com/2016/08/08/install-opencv-on-mac-osx/) up to the point 11: 'make'
 
-[install-opencv-on-mac-osx](https://deepturf.wordpress.com/2016/08/08/install-opencv-on-mac-osx/)
+2. Once the build is done, copy
+  ~/openCV-X.Y.Z/build/bin/opencv-XYZ.jar
+  and
+  ~/openCV-X.Y.Z/build/lib/libopencv_javaXYZ.dylib
+  to the
+  **sparck/java-classes/lib/** folder and rename
+  **libopencv_javaXYZ.dylib**
+  to
+  **opencv_javaXYZ.dylib**
 
-Once the build is done, copy
-
-~/openCV-X.Y.Z/build/bin/opencv-XYZ.jar
-
-and
-
-~/openCV-X.Y.Z/build/lib/libopencv_javaXYZ.dylib
-
-to the
-
-sparck/java-classes/lib/ folder and rename
-
-**libopencv_javaXYZ.dylib** to **opencv_javaXYZ.dylib**
-
-now we need to make changes to the Runpath Search path of the dylib.
+3. now we need to make changes to the Runpath Search path of the dylib.
 
 a nice description can be found [here](https://blog.krzyzanowskim.com/2018/12/05/rpath-what/)
 
