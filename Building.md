@@ -6,6 +6,8 @@
 
 clone this repo and follow the [[installation-instructions|Installation]] for flavor 2.
 
+Notice: This repo is using git LFS: https://www.atlassian.com/git/tutorials/git-lfs#installing-git-lfs
+
 ## Building for OSX
 
 Follow the scripts numbers inside the **build/OSX** folder
