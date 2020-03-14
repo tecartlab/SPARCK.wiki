@@ -31,16 +31,21 @@ Follow the scripts numbers inside the **build/OSX** folder
 3. execute the apple script **step_3_buildFinalize.scpt**
 4. codesign the new app
    
-   for this double click **step_4_codeSign.command**
+   use **step_4_codeSign.command**
 5. open DropDMG
    - make sure under Preferences > Configurations > signing: the current codesigning certificate is selected
    - drag and drop the app into the app window
    - simplify the dmg file name
-6. [notarize](NotarizingMaxAppliactions) the dmg this will take some time (uploading to and notarizing by the apple server)
-   - double click **step_6_notarization.command**
-   you need to have a apple developer for this.
-7. check the progress. an email arrives once the process has been completed
-8. staple the dmg
+6. Notarize the dmg. 
+
+   use **step_6_notarization.command** - you need to have a apple developer for this and [adjust the settings](NotarizingMaxAppliactions) accordingly  
+   This will take some time (uploading to and notarizing by the apple server)
+7. check the progress. 
+
+   use **step_7_checkNotarizationStatus.command**. an email arrives once the process has been completed
+8. staple the dmg. 
+   
+   use **step_8_staple.command**
 9. zip the dmg.
-10. upload the zip to the server.
+10. upload the zip to the [server](https://github.com/tecartlab/SPARCK/releases).
 
