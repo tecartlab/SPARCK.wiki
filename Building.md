@@ -63,13 +63,16 @@ Follow the scripts numbers inside the **build/OSX** folder
 9. Notarize the dmg. 
 
    use **step_09_notarization.command** - you need to have a apple developer for this and [adjust the settings](NotarizingMaxAppliactions) accordingly  
-   This will take some time (uploading to and notarizing by the apple server)
+   This will take some time (uploading to and notarizing by the apple server)  
+
 10. check the progress. 
 
    use **step_10_checkNotarizationStatus.command**. an email arrives once the process has been completed  
+
 11. staple the dmg. 
 
    use **step_11_staple.command**  
+
 12. zip the dmg.
 13. upload the zip to the [server](https://github.com/tecartlab/SPARCK/releases).
 
