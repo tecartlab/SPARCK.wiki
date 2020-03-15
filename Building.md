@@ -40,26 +40,32 @@ Follow the scripts numbers inside the **build/OSX** folder
 
 5. add the embedded JRE
 
-   This step requires Java 13 installed. Run the script **step_05_addEmbeddedJRE.scpt** and a slimmed down JRE is created to be embedded inside the application
+   This step requires Java 13 installed. Run the script **step_05_addEmbeddedJRE.scpt** and a slimmed down JRE is created and embedded inside the application
+
 6. Test the app first before continuing.
 
 7. codesign the new app
    
    use **step_07_codeSign.command**
+
 8. open DropDMG
    - make sure under Preferences > Configurations > signing: the current codesigning certificate is selected
    - drag and drop the app into the app window
    - simplify the dmg file name
+
 9. Notarize the dmg. 
 
    use **step_09_notarization.command** - you need to have a apple developer for this and [adjust the settings](NotarizingMaxAppliactions) accordingly  
    This will take some time (uploading to and notarizing by the apple server)
+
 10. check the progress. 
 
    use **step_10_checkNotarizationStatus.command**. an email arrives once the process has been completed
+
 11. staple the dmg. 
    
    use **step_11_staple.command**
+
 12. zip the dmg.
 13. upload the zip to the [server](https://github.com/tecartlab/SPARCK/releases).
 
