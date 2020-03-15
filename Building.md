@@ -1,6 +1,7 @@
 # Build prerequisites
 
-[[Instructions|BuildOpenCV4SPARCK]] on how to build openCV for SPARCK.
+   - [[Instructions|BuildOpenCV4SPARCK]] on how to build openCV for SPARCK.
+   - [[Setting Up Eclipse for SPARCK|Setting Up Eclipse for SPARCK]] to compile the java externals.
 
 # Building SPARCK application 
 
@@ -13,7 +14,12 @@ Notice: This repo is using git LFS: https://www.atlassian.com/git/tutorials/git-
 Follow the scripts numbers inside the **build/OSX** folder
 
 0. Apply the new version and build number inside Eclipse.
-   - [[Build|Setting Up Eclipse for SPARCK]] new sparck.jar.
+   - navigate to src > com > tecartlab > sparck > misc > Versioner
+   - change:
+      - the BUILD_NUMBER
+      - the VERSION
+      - the BUILD_YEAR, BUILD_MONTH, BUILD_DAY
+   - Build new sparck.jar by pressing the 'Build All' - icon in the top toolbar.
 1. Execute **step_01_buildMaxExportScript.scpt**. 
 
    This will create the **step_02_ maxScriptForExport.txt** you will need for the next step
