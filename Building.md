@@ -69,7 +69,7 @@ Follow the scripts numbers inside the **build/OSX** folder
    - you need to have a apple developer for this and [adjust the settings](NotarizingMaxAppliactions) accordingly
    - you might have to update to the latest XCode (10 upwards supports this)
    - you might have to enter 'sudo xcode-select -s /Applications/Xcode.app' inside the terminal if you encounter a 'xcrun: error: unable to find utility "altool"' error.
-   This will take some time (uploading to and notarizing by the apple server)  
+   - This will take some time (uploading to and notarizing by the apple server)  
 
 10. check the progress.
 
