@@ -47,7 +47,10 @@ Follow the scripts numbers inside the **build/OSX** folder
 
 5. add the embedded JRE
 
-   This step requires Java 13 installed. Run the script **step_05_addEmbeddedJRE.scpt** and a slimmed down JRE is created and embedded inside the application
+   This step requires Java 13 installed. 
+   - load the script **step_05_addEmbeddedJRE.scpt**
+   - check if the path to the JDK is correct.
+   - Run the script and a slimmed down JRE is created and embedded inside the application
 
 6. Test the app first before continuing.
 
