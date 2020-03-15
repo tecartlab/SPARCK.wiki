@@ -21,7 +21,7 @@ Follow the scripts numbers inside the **build/OSX** folder
    - open Sparck.maxpat
    - Menu > File > Max Menu
    - Menu > File > Build Collective/Application..
-      - press 'Open Script..' and choose **step_1_buildMaxScript.txt**
+      - press 'Open Script..' and choose **step_02_ maxScriptForExport.txt**
       - press 'Build'
          - choose 'Application' for File Format
          - save inside the **build/OSX/build** folder and call it **SPARCK.app**
