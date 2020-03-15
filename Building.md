@@ -23,7 +23,7 @@ Follow the scripts numbers inside the **build/OSX** folder
 1. Execute **step_01_buildMaxExportScript.scpt**. 
 
    This will create the **step_02_ maxScriptForExport.txt** you will need for the next step
-2. Export SPARCK from Max.
+2. Export SPARCK from Max. For this you need a Max License.
    - open Max
    - open Sparck.maxpat
    - Menu > File > Max Menu
