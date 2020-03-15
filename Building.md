@@ -64,7 +64,6 @@ Follow the scripts numbers inside the **build/OSX** folder
 
    use **step_09_notarization.command** - you need to have a apple developer for this and [adjust the settings](NotarizingMaxAppliactions) accordingly  
    This will take some time (uploading to and notarizing by the apple server)
-
 10. check the progress. 
 
    use **step_10_checkNotarizationStatus.command**. an email arrives once the process has been completed  
