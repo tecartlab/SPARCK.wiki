@@ -73,7 +73,8 @@ Follow the scripts numbers inside the **build/OSX** folder
 
 10. check the progress.
 
-   use **step_10_checkNotarizationStatus.command**. an email arrives once the process has been completed
+   - use **step_10_checkNotarizationStatus.command**. an email arrives once the process has been completed
+   - use 'xcrun altool --notarization-info notorization_uuid -u 'concept@maybites.ch' -p "@keychain:AD_PASSWORD"' to get more info if the notarization failed. (replace notorization_uuid with the uuid the status command returns.)
 
 11. staple the dmg.
 
