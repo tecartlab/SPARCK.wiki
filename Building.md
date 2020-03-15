@@ -12,7 +12,8 @@ Notice: This repo is using git LFS: https://www.atlassian.com/git/tutorials/git-
 
 Follow the scripts numbers inside the **build/OSX** folder
 
-0. Apply the new version and build number inside [[Eclipse|Setting Up Eclipse for SPARCK]].
+0. Apply the new version and build number inside Eclipse.
+   - [[Build|Setting Up Eclipse for SPARCK]] new sparck.jar.
 1. Execute **step_01_buildMaxExportScript.scpt**. 
 
    This will create the **step_02_ maxScriptForExport.txt** you will need for the next step
