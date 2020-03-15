@@ -67,12 +67,10 @@ Follow the scripts numbers inside the **build/OSX** folder
 
 10. check the progress. 
 
-   use **step_10_checkNotarizationStatus.command**. an email arrives once the process has been completed
-
+   use **step_10_checkNotarizationStatus.command**. an email arrives once the process has been completed  
 11. staple the dmg. 
 
-   use **step_11_staple.command**
-
+   use **step_11_staple.command**  
 12. zip the dmg.
 13. upload the zip to the [server](https://github.com/tecartlab/SPARCK/releases).
 
