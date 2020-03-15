@@ -13,7 +13,10 @@ Notice: This repo is using git LFS: https://www.atlassian.com/git/tutorials/git-
 Follow the scripts numbers inside the **build/OSX** folder
 
 0. Apply the new version and build number inside eclipse.
-1. Export SPARCK from Max.
+1. Execute **step_1_buildMaxExportScript.scpt**. 
+
+   This will create the **step_02_ maxScriptForExport.txt** you will need for the next step
+2. Export SPARCK from Max.
    - open Max
    - open Sparck.maxpat
    - Menu > File > Max Menu
@@ -22,7 +25,7 @@ Follow the scripts numbers inside the **build/OSX** folder
       - press 'Build'
          - choose 'Application' for File Format
          - save inside the **build/OSX/build** folder and call it **SPARCK.app**
-2. edit the Info file and apply the new version and build numbers.
+3. edit the Info file and apply the new version and build numbers.
    
    You can double click **step_2_editInfo.command** which will open the /bundle/Info.plist file in your favorite text editor. 
    - go find **<key>CFBundleGetInfoString</key>** and update the version number.
@@ -31,34 +34,34 @@ Follow the scripts numbers inside the **build/OSX** folder
    - same with **<key>CFBundleVersion</key>**
 
    save and close the document.
-3. build the JRE
+4. build the JRE
 
    This step requires Java 13 installed. Run the script **step_3_buildJRE.scpt** and a slimmed down JRE is created to be embedded inside the application
-4. finalize the SPARCK app by executing the apple script **step_4_buildFinalize.scpt**.
+5. finalize the SPARCK app by executing the apple script **step_4_buildFinalize.scpt**.
 
    This will create a fully functional SPARCK app.  
 
-Test the app first before continuing.
+6. Test the app first before continuing.
 
-5. codesign the new app
+7. codesign the new app
    
    use **step_5_codeSign.command**
-6. open DropDMG
+8. open DropDMG
    - make sure under Preferences > Configurations > signing: the current codesigning certificate is selected
    - drag and drop the app into the app window
    - simplify the dmg file name
-7. Notarize the dmg. 
+9. Notarize the dmg. 
 
    use **step_7_notarization.command** - you need to have a apple developer for this and [adjust the settings](NotarizingMaxAppliactions) accordingly  
    This will take some time (uploading to and notarizing by the apple server)
-8. check the progress. 
+10. check the progress. 
 
    use **step_8_checkNotarizationStatus.command**. an email arrives once the process has been completed
-9. staple the dmg. 
+11. staple the dmg. 
    
    use **step_9_staple.command**
-9. zip the dmg.
-10. upload the zip to the [server](https://github.com/tecartlab/SPARCK/releases).
+12. zip the dmg.
+13. upload the zip to the [server](https://github.com/tecartlab/SPARCK/releases).
 
 # Building for WINDOWS
 
