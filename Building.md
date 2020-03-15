@@ -12,7 +12,7 @@ Notice: This repo is using git LFS: https://www.atlassian.com/git/tutorials/git-
 
 Follow the scripts numbers inside the **build/OSX** folder
 
-0. Apply the new version and build number inside eclipse.
+0. Apply the new version and build number inside Eclipse.
 1. Execute **step_01_buildMaxExportScript.scpt**. 
 
    This will create the **step_02_ maxScriptForExport.txt** you will need for the next step
@@ -54,13 +54,16 @@ Follow the scripts numbers inside the **build/OSX** folder
    - simplify the dmg file name
 
 9. Notarize the dmg. 
+
    use **step_09_notarization.command** - you need to have a apple developer for this and [adjust the settings](NotarizingMaxAppliactions) accordingly  
    This will take some time (uploading to and notarizing by the apple server)
 
 10. check the progress. 
+
    use **step_10_checkNotarizationStatus.command**. an email arrives once the process has been completed
 
 11. staple the dmg. 
+
    use **step_11_staple.command**
 
 12. zip the dmg.
