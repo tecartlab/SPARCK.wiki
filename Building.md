@@ -34,51 +34,58 @@ Follow the scripts numbers inside the **build/OSX** folder
          - save inside the **build/OSX/build** folder and call it **SPARCK.app**
 3. edit the Info file and apply the new version and build numbers.
    
-   You can double click **step_03_editInfo.command** which will open the /bundle/Info.plist file in your favorite text editor. 
+   - double click **step_03_editInfo.command** which will open the /bundle/Info.plist file inside Atom (if you have [installed](https://atom.io/) it). 
    - go find **<key>CFBundleGetInfoString</key>** and update the version number.
    - same with **<key>CFBundleLongVersionString</key>** and
    - same with **<key>CFBundleShortVersionString</key>** and
    - same with **<key>CFBundleVersion</key>**
 
    save and close the document.
-4. finalize the SPARCK app by executing the apple script **step_04_buildFinalize.scpt**.
+4. finalize the SPARCK app
+   - execute the apple script **step_04_buildFinalize.scpt**.
+   - This will create a fully functional SPARCK app. Only the embedded JRE is missing.
 
-   This will create a fully functional SPARCK app. Only the embedded JRE is missing.
-
-5. add the embedded JRE
-
-   This step requires Java 13 installed. 
+5. add the embedded JRE. This step requires Java 13 installed. 
    - load the script **step_05_addEmbeddedJRE.scpt**
    - check if the path to the JDK is correct.
    - Run the script and a slimmed down JRE is created and embedded inside the application
 
 6. Test the app first before continuing.
 
-7. codesign the new app
-   - you need to have node installed for this. Use [Homebrew](https://brew.sh/) -> ```brew install node```
-   - run **step_07_codeSign.command** to execute the **step_07_codeSign.js** script.
+7. codesign the new app. 
+   - you need to have an [apple developer account](NotarizingMaxAppliactions)
+   - you need to have node installed. Use [Homebrew](https://brew.sh/) -> ```brew install node```
+   - open a terminal window
+   - drag **step_07_codeSign.command** to the window
+   - add the TeamID from your developer account as a command line argument
+   - execute the script. it will execute the **step_07_codeSign.js** script.
 
 8. open DropDMG
    - make sure under Preferences > Configurations > signing: the current codesigning certificate is selected
    - drag and drop the app into the app window
    - simplify the dmg file name
 
-9. Notarize the dmg.
-
-   use **step_09_notarization.command** 
-   - you need to have a apple developer for this and [adjust the settings](NotarizingMaxAppliactions) accordingly
-   - you might have to update to the latest XCode (10 upwards supports this)
-   - you might have to enter 'sudo xcode-select -s /Applications/Xcode.app' inside the terminal if you encounter a 'xcrun: error: unable to find utility "altool"' error.
+9. Notarize the dmg. (you need to have an apple developer account for this)
+   - prerequisites: 
+      - you need to have an [apple developer account](NotarizingMaxAppliactions)
+       - you might have to update to the latest XCode (10 upwards supports this)
+       - you might have to enter 'sudo xcode-select -s /Applications/Xcode.app' inside the terminal if you encounter a 'xcrun: error: unable to find utility "altool"' error.
+   - open and run **step_09_notarization.scpt**
+   - enter the bundle id (if you don't want to run with the default)
+   - enter your UserID
+   - enter your TeamID
+   - The scripts assumes your password is stored in you keychain as an application password under the name AD_PASSWORD
    - This will take some time (uploading to and notarizing by the apple server)  
+   - once the upload is finished, the script will return the UUID with which you can check the progress.
 
 10. check the progress.
-
-   - use **step_10_checkNotarizationStatus.command**. an email arrives once the process has been completed
-   - use 'xcrun altool --notarization-info notorization_uuid -u 'concept@maybites.ch' -p "@keychain:AD_PASSWORD"' to get more info if the notarization failed. (replace notorization_uuid with the uuid the status command returns.)
+   - apple will send an email with the UUID
+   - to check the progress: run **step_10_checkNotarizationStatus.scpt** and enter the UserID
+   - if there are any problems:
+      - run **step_10_checkNotarizationInfo.scpt**. enter the UUID and UserID to get more detailed infos
 
 11. staple the dmg.
-
-   use **step_11_staple.command**
+   - execute the **step_11_staple.command**
 
 12. zip the dmg.
 13. upload the zip to the [server](https://github.com/tecartlab/SPARCK/releases).
