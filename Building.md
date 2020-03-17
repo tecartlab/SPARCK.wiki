@@ -55,9 +55,8 @@ Follow the scripts numbers inside the **build/OSX** folder
 6. Test the app first before continuing.
 
 7. codesign the new app
-   
    - you need to have node installed for this. Use [Homebrew](https://brew.sh/) -> ```brew install node```
-   - use **step_07_codeSign.command**
+   - run **step_07_codeSign.command** to execute the **step_07_codeSign.js** script.
 
 8. open DropDMG
    - make sure under Preferences > Configurations > signing: the current codesigning certificate is selected
