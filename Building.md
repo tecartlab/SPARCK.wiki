@@ -51,7 +51,6 @@ Follow the scripts numbers inside the **build/OSX** folder
    - Run the script and a slimmed down JRE is created and embedded inside the application
 
 6. Test the app first before continuing.
-
 7. codesign the new app. 
    - you need to have an [apple developer account](NotarizingMaxAppliactions)
    - you need to have node installed. Use [Homebrew](https://brew.sh/) -> ```brew install node```
