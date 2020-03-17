@@ -59,7 +59,7 @@ Follow the scripts numbers inside the **build/OSX** folder
    - add the TeamID from your developer account as a command line argument
    - execute the script. it will execute the **step_07_codeSign.js** script.
 
-8. open (DropDMG)[https://c-command.com/dropdmg/] (my preferred tool for creating dmg's)
+8. open [DropDMG](https://c-command.com/dropdmg/) (my preferred tool for creating dmg's)
    - make sure under Preferences > Configurations > signing: the current codesigning certificate is selected
    - drag and drop the app into the app window
    - simplify the dmg file name
