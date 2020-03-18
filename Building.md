@@ -110,9 +110,8 @@ The scripts numbers inside <SPARCK_REPO>/build/WIN correspond the the following 
       - press 'Open Script..' and choose **step_02_ maxScriptForExport.txt**
       - press 'Build'
          - choose 'Application' for File Format
-         - save inside the **build/OSX/build** folder and call it **SPARCK.app**
-3. Finalize the building of the SPARCK app. 
-   - This step requires Java JDK 13 to be installed.
+         - save inside the **build/WIN/build** folder and call it **SPARCK.exe**
+3. Finalize the building of the SPARCK app. This step requires Java JDK 13 to be installed.
    - check inside the **step_03_buildFinalize.bat** script if the path to the JDK is correct
    - execute **step_03_buildFinalize.bat**  
       This will create a fully functional SPARCK app, including the building of the embedded JRE.
