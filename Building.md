@@ -63,19 +63,6 @@ Follow the scripts numbers inside the **build/OSX** folder
    - drag and drop the app into the app window
    - simplify the dmg file name
 
-9. Notarize the dmg. (you need to have an [apple developer account](NotarizingMaxAppliactions) for this)
-   - prerequisites: 
-      - you might have to update to the latest XCode (10 upwards supports this)
-      - you might have to enter 'sudo xcode-select -s /Applications/Xcode.app' inside the terminal if you encounter a 'xcrun: error: unable to find utility "altool"' error.
-   - open and run **step_09_notarization.scpt**
-      - enter the bundle id (if you don't want to run with the default)
-      - enter your UserID
-      - enter your TeamID
-
-      The scripts assumes your password is stored in you keychain as an application password under the name AD_PASSWORD  
-      - This will take some time (uploading to and notarizing by the apple server)  
-      - once the upload is finished, the script will return the UUID with which you can check the progress.  
-
 10. Notarize the dmg. (you need to have an [apple developer account](NotarizingMaxAppliactions) for this)
    - prerequisites: 
       - you might have to update to the latest XCode (10 upwards supports this)
