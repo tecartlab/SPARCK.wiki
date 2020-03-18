@@ -63,7 +63,7 @@ Follow the scripts numbers inside the **build/OSX** folder
    - drag and drop the app into the app window
    - simplify the dmg file name
 
-10. Notarize the dmg. (you need to have an [apple developer account](NotarizingMaxAppliactions) for this)
+9. Notarize the dmg. (you need to have an [apple developer account](NotarizingMaxAppliactions) for this)
    - prerequisites: 
       - you might have to update to the latest XCode (10 upwards supports this)
       - you might have to enter 'sudo xcode-select -s /Applications/Xcode.app' inside the terminal if you encounter a 'xcrun: error: unable to find utility "altool"' error.
@@ -76,17 +76,17 @@ Follow the scripts numbers inside the **build/OSX** folder
       - This will take some time (uploading to and notarizing by the apple server)  
       - once the upload is finished, the script will return the UUID with which you can check the progress.  
 
-11. check the progress.
+9. check the progress.
    - to check the progress: run **step_10_checkNotarizationStatus.scpt** and enter the UserID
    - apple will send an email with the UUID once it is finished with the process
    - if there are any problems:
       - run **step_10_checkNotarizationInfo.scpt**. enter the UUID and UserID to get more detailed infos
 
-12. staple the dmg.
+9. staple the dmg.
    - execute the **step_11_staple.command**
 
-13. zip the dmg.
-14. upload the zip to the [server](https://github.com/tecartlab/SPARCK/releases).
+9. zip the dmg.
+9. upload the zip to the [server](https://github.com/tecartlab/SPARCK/releases).
 
 # Building for WINDOWS
 
