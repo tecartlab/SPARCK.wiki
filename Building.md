@@ -117,7 +117,14 @@ Test the app first before continuing.
    - start RecourceHacker http://www.angusj.com/resourcehacker/
    - load SPARCK.exe
    - go to Version Info -> 1 : 1033
-   - edit the app infos
+   - edit the app infos by replacing the following lines:
+      ```		
+                VALUE "FileVersion", "1.1.0"
+		VALUE "ProductVersion", "1.1.0"
+		VALUE "CompanyName", "tecartlab.com"
+		VALUE "FileDescription", "Sparck (64bit)"
+		VALUE "LegalCopyright", "Copyright © tecartlab 2012-2020"
+      ```
    - Compile script (green arrow)
    - save
 5. create the installer
