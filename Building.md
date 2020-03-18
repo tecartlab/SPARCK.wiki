@@ -118,10 +118,9 @@ Test the app first before continuing.
    - load SPARCK.exe
    - go to Version Info -> 1 : 1033
    - edit the app infos by replacing the following lines:
-      ```		
-                
-                VALUE "FileVersion", "1.1.0"
-		VALUE "ProductVersion", "1.1.0"
+      ```
+		VALUE "FileVersion", "0.5.0.1"
+		VALUE "ProductVersion", "0.5.0.1"
 		VALUE "CompanyName", "tecartlab.com"
 		VALUE "FileDescription", "Sparck (64bit)"
 		VALUE "LegalCopyright", "Copyright © tecartlab 2012-2020"
