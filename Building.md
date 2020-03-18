@@ -124,6 +124,11 @@ The scripts numbers inside <SPARCK_REPO>/build/WIN correspond the the following 
    - go to Version Info -> 1 : 1033
    - edit the app infos by replacing the following lines:
       ```
+FILEVERSION 1,1,0,26
+PRODUCTVERSION 1,1,0,26
+      ```
+      where **1,1,0** is the version and **,26 **the build number
+      ```
 		VALUE "FileVersion", "1.1.0"
 		VALUE "ProductVersion", "1.1.0"
 		VALUE "CompanyName", "tecartlab.com"
