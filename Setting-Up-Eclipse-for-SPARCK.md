@@ -8,7 +8,7 @@ If you need to edit the java externals for SPARCK, you can use the Eclipse IDE f
    2. Choose 'General/Projects from Folders or Archive' -> Next
    3. Press 'Directory...' and choose the /externals/java folder.
 5. Create the needed UserLibraries
-   1. open Eclipse Preferences (On OSX: Menu > Eclipse > Preferences..)
+   1. open Eclipse Preferences (On OSX: Menu > Eclipse > Preferences.., On WIN: Menu > Window> Preferences.., )
    2. navigate to Java > Build Path > User Libraries
    3. create the SparckLibraries
        1. Press New.. 
