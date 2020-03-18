@@ -11,7 +11,7 @@ Notice: This repo is using git LFS: https://www.atlassian.com/git/tutorials/git-
 
 ## Building for OSX
 
-Follow the scripts numbers inside the **build/OSX** folder
+The scripts numbers inside <SPARCK_REPO>/build/OSX folder correspond the the following steps:
 
 0. Apply the new version and build number inside Eclipse.
    - navigate to src > com > tecartlab > sparck > misc > Versioner
@@ -90,7 +90,7 @@ Follow the scripts numbers inside the **build/OSX** folder
 
 # Building for WINDOWS
 
-Follow the scripts numbers:
+The scripts numbers inside <SPARCK_REPO>/build/WIN correspond the the following steps:
 
 0. Apply the new version and build number inside Eclipse. (If you haven't done it yet for OSX)
    - navigate to src > com > tecartlab > sparck > misc > Versioner
@@ -112,10 +112,10 @@ Follow the scripts numbers:
          - choose 'Application' for File Format
          - save inside the **build/OSX/build** folder and call it **SPARCK.app**
 3. Finalize the building of the SPARCK app. 
-  - This step requires Java JDK 13 to be installed.
-  - check inside the **step_03_buildFinalize.bat** script if the path to the JDK is correct
-  - execute **step_03_buildFinalize.bat**  
-     This will create a fully functional SPARCK app, including the building of the embedded JRE.
+   - This step requires Java JDK 13 to be installed.
+   - check inside the **step_03_buildFinalize.bat** script if the path to the JDK is correct
+   - execute **step_03_buildFinalize.bat**  
+      This will create a fully functional SPARCK app, including the building of the embedded JRE.
 
 4. Test the app first before continuing.
 
@@ -134,4 +134,5 @@ Follow the scripts numbers:
    - Compile script (green arrow)
    - save
 6. create the installer
-   - run the inno script
+   - run the inno script **step_06_buildSparckWin64bit.iss**
+7. upload the zip to the [server](https://github.com/tecartlab/SPARCK/releases).
