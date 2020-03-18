@@ -133,7 +133,7 @@ The scripts numbers inside <SPARCK_REPO>/build/WIN correspond the the following 
 		VALUE "FileDescription", "Sparck (64bit)"
 		VALUE "LegalCopyright", "Copyright © tecartlab 2012-2020"
       ```
-      where **1,1,0** is the version and **,26 ** is the build number. (they have to be commas!)
+      where **1,1,0** is the version and **,26** is the build number. (they have to be commas!)
    - Compile script (green arrow)
    - save
 6. create the installer
