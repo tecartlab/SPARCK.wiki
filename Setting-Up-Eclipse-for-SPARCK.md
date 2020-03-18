@@ -2,7 +2,7 @@ If you need to edit the java externals for SPARCK, you can use the Eclipse IDE f
 
 1. download Eclipse: https://www.eclipse.org/downloads/
 2. Install the Standard Eclipse setup
-3. Open Eclipse and choose a suitable folder on you disk. (shouldn't be inside the sparck repo)
+3. Open Eclipse and choose a suitable folder as a workspace on you disk. (shouldn't be inside the sparck repo)
 4. Import the Eclipse project into your workspace:
    1. Right-click into the Package Explorer and choose 'Import..'
    2. Choose 'General/Projects from Folders or Archive' -> Next
