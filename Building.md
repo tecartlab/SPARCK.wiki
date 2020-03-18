@@ -73,20 +73,33 @@ Follow the scripts numbers inside the **build/OSX** folder
       - enter your TeamID
 
       The scripts assumes your password is stored in you keychain as an application password under the name AD_PASSWORD  
-      This will take some time (uploading to and notarizing by the apple server)  
-      once the upload is finished, the script will return the UUID with which you can check the progress.  
+      - This will take some time (uploading to and notarizing by the apple server)  
+      - once the upload is finished, the script will return the UUID with which you can check the progress.  
 
-10. check the progress.
+10. Notarize the dmg. (you need to have an [apple developer account](NotarizingMaxAppliactions) for this)
+   - prerequisites: 
+      - you might have to update to the latest XCode (10 upwards supports this)
+      - you might have to enter 'sudo xcode-select -s /Applications/Xcode.app' inside the terminal if you encounter a 'xcrun: error: unable to find utility "altool"' error.
+   - open and run **step_09_notarization.scpt**
+      - enter the bundle id (if you don't want to run with the default)
+      - enter your UserID
+      - enter your TeamID
+
+      The scripts assumes your password is stored in you keychain as an application password under the name AD_PASSWORD  
+      - This will take some time (uploading to and notarizing by the apple server)  
+      - once the upload is finished, the script will return the UUID with which you can check the progress.  
+
+11. check the progress.
    - to check the progress: run **step_10_checkNotarizationStatus.scpt** and enter the UserID
    - apple will send an email with the UUID once it is finished with the process
    - if there are any problems:
       - run **step_10_checkNotarizationInfo.scpt**. enter the UUID and UserID to get more detailed infos
 
-11. staple the dmg.
+12. staple the dmg.
    - execute the **step_11_staple.command**
 
-12. zip the dmg.
-13. upload the zip to the [server](https://github.com/tecartlab/SPARCK/releases).
+13. zip the dmg.
+14. upload the zip to the [server](https://github.com/tecartlab/SPARCK/releases).
 
 # Building for WINDOWS
 
