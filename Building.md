@@ -22,13 +22,13 @@ Follow the scripts numbers inside the **build/OSX** folder
    - Build new sparck.jar by pressing the 'Build All' - icon in the top toolbar.
 1. Execute **step_01_buildMaxExportScript.scpt**. 
 
-   This will create the **step_02_ maxScriptForExport.txt** you will need for the next step
+   This will create the **step_02_maxScriptForExport.txt** you will need for the next step
 2. Export SPARCK from Max. For this you need a Max License.
    - open Max
    - open Sparck.maxpat
    - Menu > File > Max Menu
    - Menu > File > Build Collective/Application..
-      - press 'Open Script..' and choose **step_02_ maxScriptForExport.txt**
+      - press 'Open Script..' and choose **step_02_maxScriptForExport.txt**
       - press 'Build'
          - choose 'Application' for File Format
          - save inside the **build/OSX/build** folder and call it **SPARCK.app**
@@ -92,29 +92,35 @@ Follow the scripts numbers inside the **build/OSX** folder
 
 Follow the scripts numbers:
 
-0. Apply the new version and build number inside eclipse.
-1. Export SPARCK from Max.
+0. Apply the new version and build number inside Eclipse. (If you haven't done it yet for OSX)
+   - navigate to src > com > tecartlab > sparck > misc > Versioner
+   - change:
+      - the BUILD_NUMBER
+      - the VERSION
+      - the BUILD_YEAR, BUILD_MONTH, BUILD_DAY
+   - Build new sparck.jar by pressing the 'Build All' - icon in the top toolbar.
+1. Execute **step_01_buildMaxExportScript.scpt**. 
+
+   This will create the **step_02_maxScriptForExport.txt** you will need for the next step
+2. Export SPARCK from Max. For this you need a Max License.
    - open Max
    - open Sparck.maxpat
    - Menu > File > Max Menu
    - Menu > File > Build Collective/Application..
-      - press 'Open Script..' and choose **step_1_buildMaxScript.txt**
+      - press 'Open Script..' and choose **step_02_ maxScriptForExport.txt**
       - press 'Build'
          - choose 'Application' for File Format
-         - save inside the **build/WIN/build** folder and call it **SPARCK.exe**
-2. build the JRE
+         - save inside the **build/OSX/build** folder and call it **SPARCK.app**
+3. Finalize the building of the SPARCK app. 
+  - This step requires Java JDK 13 to be installed.
+  - check inside the **step_03_buildFinalize.bat** script if the path to the JDK is correct
+  - execute **step_03_buildFinalize.bat**  
+     This will create a fully functional SPARCK app, including the building of the embedded JRE.
 
-   This step requires Java 13 installed. Run the script **step_2_buildJRE.bat** and a slimmed down JRE is created 
+4. Test the app first before continuing.
 
-3. Finalize the building of the SPARCK app
-
-   execute **step_3_buildFinalize.bat**  
-   This will create a fully functional SPARCK app.  
-
-Test the app first before continuing.
-
-4. edit the executables properties
-   - start RecourceHacker http://www.angusj.com/resourcehacker/
+5. edit the executables properties
+   - start [RecourceHacker](http://www.angusj.com/resourcehacker/)
    - load SPARCK.exe
    - go to Version Info -> 1 : 1033
    - edit the app infos by replacing the following lines:
@@ -127,5 +133,5 @@ Test the app first before continuing.
       ```
    - Compile script (green arrow)
    - save
-5. create the installer
+6. create the installer
    - run the inno script
