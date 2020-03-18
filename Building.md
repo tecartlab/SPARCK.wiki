@@ -142,4 +142,6 @@ The scripts numbers inside <SPARCK_REPO>/build/WIN correspond the the following 
    - adjust the **#define MyAppVersion**
    - adjust the **#define MyInstallerName** with the new version and build number
    - Menu > Project > Compile
-7. upload the zip to the [server](https://github.com/tecartlab/SPARCK/releases).
+7. zip the dmg. 
+   - naming convention: **SPARCK_X.Y.Z_(bnn)_WIN.exe.zip**
+8. upload the zip to the [server](https://github.com/tecartlab/SPARCK/releases).
