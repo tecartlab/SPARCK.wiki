@@ -71,9 +71,10 @@ Follow the scripts numbers inside the **build/OSX** folder
       - enter the bundle id (if you don't want to run with the default)
       - enter your UserID
       - enter your TeamID
-      - The scripts assumes your password is stored in you keychain as an application password under the name AD_PASSWORD
-      - This will take some time (uploading to and notarizing by the apple server)  
-      - once the upload is finished, the script will return the UUID with which you can check the progress.
+
+      The scripts assumes your password is stored in you keychain as an application password under the name AD_PASSWORD  
+      This will take some time (uploading to and notarizing by the apple server)  
+      once the upload is finished, the script will return the UUID with which you can check the progress.  
 
 10. check the progress.
    - to check the progress: run **step_10_checkNotarizationStatus.scpt** and enter the UserID
