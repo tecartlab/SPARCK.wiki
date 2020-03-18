@@ -126,15 +126,14 @@ The scripts numbers inside <SPARCK_REPO>/build/WIN correspond the the following 
       ```
 FILEVERSION 1,1,0,26
 PRODUCTVERSION 1,1,0,26
-      ```
-      where **1,1,0** is the version and **,26 **the build number
-      ```
+
 		VALUE "FileVersion", "1.1.0"
 		VALUE "ProductVersion", "1.1.0"
 		VALUE "CompanyName", "tecartlab.com"
 		VALUE "FileDescription", "Sparck (64bit)"
 		VALUE "LegalCopyright", "Copyright © tecartlab 2012-2020"
       ```
+      where **1,1,0** is the version and **,26 **the build number  
    - Compile script (green arrow)
    - save
 6. create the installer
