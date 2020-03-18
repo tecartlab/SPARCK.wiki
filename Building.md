@@ -85,7 +85,8 @@ The scripts numbers inside <SPARCK_REPO>/build/OSX folder correspond the the fol
 9. staple the dmg.
    - execute the **step_11_staple.command**
 
-9. zip the dmg.
+9. zip the dmg. 
+   - naming convention: **SPARCK_X.Y.Z_(bnn)_OSX.dmg.zip**
 9. upload the zip to the [server](https://github.com/tecartlab/SPARCK/releases).
 
 # Building for WINDOWS
@@ -137,5 +138,8 @@ The scripts numbers inside <SPARCK_REPO>/build/WIN correspond the the following 
    - Compile script (green arrow)
    - save
 6. create the installer
-   - run the inno script **step_06_buildSparckWin64bit.iss**
+   - open the inno script **step_06_buildSparckWin64bit.iss**
+   - adjust the **#define MyAppVersion**
+   - adjust the **#define MyInstallerName** with the new version and build number
+   - Menu > Project > Compile
 7. upload the zip to the [server](https://github.com/tecartlab/SPARCK/releases).
