@@ -33,7 +33,6 @@ Follow the scripts numbers inside the **build/OSX** folder
          - choose 'Application' for File Format
          - save inside the **build/OSX/build** folder and call it **SPARCK.app**
 3. edit the Info file and apply the new version and build numbers.
-   
    - double click **step_03_editInfo.command** which will open the /bundle/Info.plist file inside Atom (if you have [installed](https://atom.io/) it). 
    - go find **<key>CFBundleGetInfoString</key>** and update the version number.
    - same with **<key>CFBundleLongVersionString</key>** and
@@ -64,22 +63,21 @@ Follow the scripts numbers inside the **build/OSX** folder
    - drag and drop the app into the app window
    - simplify the dmg file name
 
-9. Notarize the dmg. (you need to have an apple developer account for this)
+9. Notarize the dmg. (you need to have an [apple developer account](NotarizingMaxAppliactions) for this)
    - prerequisites: 
-      - you need to have an [apple developer account](NotarizingMaxAppliactions)
-       - you might have to update to the latest XCode (10 upwards supports this)
-       - you might have to enter 'sudo xcode-select -s /Applications/Xcode.app' inside the terminal if you encounter a 'xcrun: error: unable to find utility "altool"' error.
+      - you might have to update to the latest XCode (10 upwards supports this)
+      - you might have to enter 'sudo xcode-select -s /Applications/Xcode.app' inside the terminal if you encounter a 'xcrun: error: unable to find utility "altool"' error.
    - open and run **step_09_notarization.scpt**
-   - enter the bundle id (if you don't want to run with the default)
-   - enter your UserID
-   - enter your TeamID
-   - The scripts assumes your password is stored in you keychain as an application password under the name AD_PASSWORD
-   - This will take some time (uploading to and notarizing by the apple server)  
-   - once the upload is finished, the script will return the UUID with which you can check the progress.
+      - enter the bundle id (if you don't want to run with the default)
+      - enter your UserID
+      - enter your TeamID
+      - The scripts assumes your password is stored in you keychain as an application password under the name AD_PASSWORD
+      - This will take some time (uploading to and notarizing by the apple server)  
+      - once the upload is finished, the script will return the UUID with which you can check the progress.
 
 10. check the progress.
-   - apple will send an email with the UUID
    - to check the progress: run **step_10_checkNotarizationStatus.scpt** and enter the UserID
+   - apple will send an email with the UUID once it is finished with the process
    - if there are any problems:
       - run **step_10_checkNotarizationInfo.scpt**. enter the UUID and UserID to get more detailed infos
 
