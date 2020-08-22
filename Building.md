@@ -2,6 +2,7 @@
 
    - [[Instructions|BuildOpenCV4SPARCK]] on how to build openCV for SPARCK.
    - [[Setting Up Eclipse for SPARCK|Setting Up Eclipse for SPARCK]] to compile the java externals.
+   - [[Compiling externals for Windows|Compiling externals for Windows]].
 
 # Building SPARCK application 
 
