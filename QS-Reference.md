@@ -7,6 +7,7 @@
 ###Structural
 * &lt;[[script|QS-script-cmd]]&gt;
 * &lt;[[que|QS-que-cmd]]&gt;
+* &lt;[[import|QS-import-cmd]]&gt;
 * &lt;[[debugger|QS-debugger-cmd]]&gt;
 
 ###Conditional
