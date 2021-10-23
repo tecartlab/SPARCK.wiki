@@ -3,3 +3,6 @@ Welcome to SPARCK Wiki. In this wiki you will find all relevant information to g
 [[Installation|Installation]]
 
 [[Building|Building]]
+
+[[QueScript|QueScript]]
+
