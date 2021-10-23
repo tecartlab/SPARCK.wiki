@@ -4,8 +4,8 @@
 
 [[Documentation|Documentation]]  
 
-* [[QueScript|QS-Introduction]]  
-  * [[reference v0.x|QS-Reference]]  
-  * {[[Expressions|QS-Expressions]]}  
-  * {[[Expressions-Usage|QS-Expr-Usage]]}  
-  * {[[Expressions-Variables|QS-Expr-Variables]]}
+* [[QueScript|QS0-Introduction]]  
+  * [[reference v0.x|QS0-Reference]]  
+  * {[[Expressions|QS0-Expressions]]}  
+  * {[[Expressions-Usage|QS0-Expr-Usage]]}  
+  * {[[Expressions-Variables|QS0-Expr-Variables]]}
