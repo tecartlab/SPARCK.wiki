@@ -1,4 +1,4 @@
-# [[home|QueScript]]/[[{expressions}|QS0-Expressions]]/Arrays
+# [[home|QueScript]]/[[reference v0.x|QS0-Reference]]/[[{expressions}|QS0-Expressions]]/Arrays
 
 Arrays can be instantiated with the ARRAY()-function:
 
@@ -16,7 +16,7 @@ or an &lt;[[expr|QS0-expr-cmd]]&gt; node:
 
 Accessing the Array is done by specifying the indices with the **[]** delimiter:
 
-    <print>onTheFly {onTheFly[0]} {onTheFly[2]}</print> 
+    <print>onTheFly {onTheFly[0]} {onTheFly[2]}</print>
 
 It is also possible to use variables as indices:
 
@@ -31,4 +31,4 @@ It is also possible to use variables as indices:
 
 where the LENGTH()-function returns the number of elements inside an Array.
 
-### Note 
+### Note
