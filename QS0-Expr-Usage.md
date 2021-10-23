@@ -1,4 +1,4 @@
-# [[home|QueScript]]/[[{expressions}|QS0-Expressions]]/Usage
+# [[home|QueScript]]/[[reference v0.x|QS0-Reference]]/[[{expressions}|QS0-Expressions]]/Usage
 
 this is a complete list where inside the quescript [[{expressions}|QS0-Expressions]] can be used
 
@@ -62,4 +62,4 @@ this &lt;[[send|QS0-send-cmd]]&gt; command references the created values and cre
 
     <wait until="{anim1.t1 > (var_1 / 2)}"/>
 
-the &lt;[[wait|QS0-wait-cmd]]&gt; command waits until the value of the variable anim1.t1 is greater than half of val_1. If this &lt;[[wait|QS0-wait-cmd]]&gt; command was right after the &lt;[[anim|QS0-anim-cmd]]&gt; command, it would wait for 5s before the script carries on, because it takes the &lt;[[anim|QS0-anim-cmd]]&gt; command 10 seconds to reach var_1 for the variable anim1.t1. 
+the &lt;[[wait|QS0-wait-cmd]]&gt; command waits until the value of the variable anim1.t1 is greater than half of val_1. If this &lt;[[wait|QS0-wait-cmd]]&gt; command was right after the &lt;[[anim|QS0-anim-cmd]]&gt; command, it would wait for 5s before the script carries on, because it takes the &lt;[[anim|QS0-anim-cmd]]&gt; command 10 seconds to reach var_1 for the variable anim1.t1.

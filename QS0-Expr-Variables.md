@@ -1,4 +1,4 @@
-# [[home|QueScript]]/[[{expressions}|QS0-Expressions]]/Variables
+# [[home|QueScript]]/[[reference v0.x|QS0-Reference]]/[[{expressions}|QS0-Expressions]]/Variables
 
 Variables are instantiated on load-time. All references from [[{expressions}|QS0-Expressions]] to variables will report an error, if the variable isn't instantiated.
 
@@ -42,9 +42,9 @@ An [[{expression}|QS0-Expressions]] that references an undeclared variable will 
 
 If variables of the same name exist in multiple scopes, the [[{expressions}|QS0-Expressions]] will take the first one it finds with the following preference: ocal-scope -> ... -> que-scope -> script-scope.
 
-The variables inside the script-scope are accessible by all [[{expressions}|QS0-Expressions]] inside all ques (i.e. $HOUR, $MIN, $SEC, $MILLI). 
+The variables inside the script-scope are accessible by all [[{expressions}|QS0-Expressions]] inside all ques (i.e. $HOUR, $MIN, $SEC, $MILLI).
 
-All variables set by the user through a message-list like 
+All variables set by the user through a message-list like
 
     var 'name' 'value'
 
@@ -62,13 +62,13 @@ script-scope variables keep their values even if the script is reloaded or a new
 
 which also stops all running ques and reloads the same script.
 
-All variables inside the que-scopes and sub-scopes will be lost once a new script is reloaded. 
+All variables inside the que-scopes and sub-scopes will be lost once a new script is reloaded.
 
 If your newly loaded script needs to access the value a script-scope variable which has been changed through user interaction via a 'var' message in a previous script, then you can initialize it at the beginning of the script the following way:
 
     <var name="gvar">{if(:gvar == NULL, 0, gvar)}</var>
 
-':gvar' will cause the [[{expressions}|QS0-Expressions]] to instantiate a variable if it doesn't exist. The 'if'-condition will then set gvar to 0 since the newly instatiated variable is NULL. 
+':gvar' will cause the [[{expressions}|QS0-Expressions]] to instantiate a variable if it doesn't exist. The 'if'-condition will then set gvar to 0 since the newly instatiated variable is NULL.
 If the variable existed in the last script, its value will be taken to set the 'gvar' again.
 
 A special case is the sub-node &lt;[[anim|QS0-anim-cmd]]&gt;:
@@ -97,5 +97,5 @@ Variables generated inside the sub-node &lt;[[anim|QS0-anim-cmd]]&gt; belong to 
 
 In order to make the values accessible for all the script, you can use the &lt;[[var|QS0-var-cmd]]&gt; cmnd. Please note though: if you want to make sure that all the current iterated values inside the &lt;[[anim|QS0-anim-cmd]]&gt; cmnd are passed on to a variable inside the &lt;[[script|QS0-script-cmd]]&gt;-scope, the &lt;[[expr|QS0-expr-cmd]]&gt; cmnd needs to be inside the &lt;[[anim|QS0-anim-cmd]]&gt; cmnd.
 
-### Note 
+### Note
 You can use the &lt;[[debugger|QS0-debugger-cmd]]&gt; node to see the current content of all the nodes. Important: if you place the &lt;[[debugger|QS0-debugger-cmd]]&gt; inside an animation node like &lt;[[anim|QS0-anim-cmd]]&gt; or &lt;[[while|QS0-while-cmd]]&gt; you will see different domains than if you place it outside of it.

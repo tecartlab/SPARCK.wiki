@@ -1,5 +1,5 @@
-# [[home|QueScript]]/{expressions}
-{expressions} can be used inisde quescript. {expressions} are in realtime evaluated operations and functions that can use variables. 
+# [[home|QueScript]]/[[reference v0.x|QS0-Reference]]/{expressions}
+{expressions} can be used inisde quescript. {expressions} are in realtime evaluated operations and functions that can use variables.
 
 {expressions} always need to be inside a {} bracket. They can use variables, strings, operands and functions. Strings can be added to each other like numbers, and if the result is a string, a string is returned.
 
@@ -39,8 +39,8 @@ timer Variable - requires the use of &lt;[[timer|QS0-timer-cmd]]&gt; (que-node m
     ==  equal
     !=  not equal
     gt  (>) greater than        \  Carefull: using < or > inside an {expr} will cause
-    st  (<) smaller than         \     a parsing error of Quescript. This is due to 
-    ge  (>=) greater equal than  /     the fact that those characters are reserved 
+    st  (<) smaller than         \     a parsing error of Quescript. This is due to
+    ge  (>=) greater equal than  /     the fact that those characters are reserved
     se  (<=) smaller equal than /      for xml-tags.
     &&  logical AND
     ||  logical OR
@@ -88,7 +88,7 @@ but in this case (if value is 'text'):
 further examples:
 
     {sin(rad(angle))}
- 
+
     {if(value == 10, value / 2, value ^ 2)}
 
 if var1=1, var2=10, var3=9 then
