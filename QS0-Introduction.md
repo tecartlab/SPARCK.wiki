@@ -1,4 +1,4 @@
-#[[home|QueScript]]/Introduction to v0.x
+# [[home|QueScript]]/Introduction to v0.x
 
 QueScript is a Java-based Max External for writing animation scripts.
 
