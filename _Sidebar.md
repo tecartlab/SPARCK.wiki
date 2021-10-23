@@ -5,7 +5,7 @@
 [[Documentation|Documentation]]  
 
 * [[QueScript|QS-Introduction]]  
-  * [[Reference|QS-Reference]]  
+  * [[reference v0.x|QS-Reference]]  
   * {[[Expressions|QS-Expressions]]}  
   * {[[Expressions-Usage|QS-Expr-Usage]]}  
   * {[[Expressions-Variables|QS-Expr-Variables]]}

@@ -1,7 +1,7 @@
-## [[Introduction|QS-Introduction]]
+# QueScript v0.x
 
-## [[Reference|QS-Reference]]
+## [[Introduction|QS0-Introduction]]
 
-## {[[Expressions|QS-Expressions]]}
+## [[reference v0.x|QS0-Reference]]
 
-
+## {[[Expressions|QS0-Expressions]]}
