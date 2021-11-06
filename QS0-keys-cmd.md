@@ -1,7 +1,7 @@
-#[[home|QueScript]]/[[reference v0.x|QS0-Reference]]/&lt;[[anim|QS0-anim-cmd]]&gt;/&lt;keys&gt;
+# [[home|QueScript]]/[[reference v0.x|QS0-Reference]]/&lt;[[anim|QS0-anim-cmd]]&gt;/&lt;keys&gt;
 &lt;keys timing="rel|abs"&gt;
 
-###Simple Example
+### Simple Example
 
     <anim name="simpleRamp" duration="5s" fadeout="2s">
         <keys>0.8</keys>
@@ -10,13 +10,13 @@
     </anim>
     <wait anim="simpleRamp"/>
 
-###Attributes
+### Attributes
 * timing =  if timing="rel", the content-values are interpreted as normalized times (between 0. and 1.).
 
-###Parent Cmd
+### Parent Cmd
 < [[anim|QS0-anim-cmd]] >
  
-###Content
+### Content
 A list of numbers that define different key-times during the animation.
 
     <keys timing="rel">0.2</keys>
@@ -44,5 +44,5 @@ then the equivalent values for timing="abs" would look like this:
 
 if you put an absolute time where quescript expects a relative time, you will get errormessages.
 
-###Explained
+### Explained
 -
