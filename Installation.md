@@ -14,7 +14,7 @@ There are three flavors of SPARCK:
 1. Download and install [[Max 8.2|https://cycling74.com/downloads/]]
 
 2. Download and install [Java 13](https://github.com/tecartlab/max-mxj/wiki/Install-Open-JDK13). 
-   * IMPORTANT: Some of Sparck's java externals/dependencies are compiled with Java13. A consequence is you need to have Java13 installed on your machine, which is the reason you need the updated max-mxj package installed, which overrides Max8 internal mxj package which can only deal with Java8. 
+   * IMPORTANT: Some of Sparck's java externals/dependencies are compiled with Java13. A consequence is you need to have Java13 installed on your machine, which is the reason you need Max 8.2 installed, which has an updated internal mxj package, which can deal with Java versions beyond version 8. 
    * On Windows the installation of openJDK13+ also requires editing the registry. Check out the ReadMe of [max-mxj](https://github.com/tecartlab/max-mxj) for detailed instructions.
 
 3. Pull [SPARCK](https://github.com/tecartlab/SPARCK) to a suitable folder on your system and symlink it to the Max8 package folder. This way you can stay up to date with the development (which is happening on the development branch).
