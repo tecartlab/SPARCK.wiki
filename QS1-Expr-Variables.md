@@ -19,7 +19,9 @@ The variable will be in the scope of the node it is located. It is possible to h
 On loading the script, the [[{expression}|QS1-Expressions]] of the &lt;[[var|QS1-var-cmd]]&gt; node inside the &lt;[[que|QS1-que-cmd]]&gt; can access the value of the {scriptScopeVar} inside the &lt;[[script|QS1-script-cmd]]&gt; scope.
 But on execution of the script, the [[{expression}|QS1-Expressions]] inside the &lt;[[print|QS1-print-cmd]]&gt; node will only be able to access the {scriptScopeVar} inside the scope of the &lt;[[que|QS1-que-cmd]]&gt;, while the {scriptScopeVar} of the &lt;[[script|QS1-script-cmd]]&gt; scope will be hidden.
 
-## Instantiate Variables with **:** or **::** prefix to the variable name
+## inside &lt;[[{expr}|QS1-Expressions]]&gt;
+
+Normally an [[{expr}|QS1-Expressions]] requires a variable to be instantiated beforehand when used inside. If no variable exists, QueScript will throw an error. But it is possible to instantiate variables on the fly by using the **:** or **::** prefix to the variable name.
 
 * '**:**' prefix instantiates the variable in the local scope if it doesn't exist in **ANY** scope yet.
 * '**::**' prefix instantiates the variable in the local scope if it doesn't exist in the **local** scope yet.
@@ -40,7 +42,7 @@ An [[{expression}|QS1-Expressions]] that references an undeclared variable will 
 
     i.e.: Error: : Variable 'globalVar' not declared | {globalVar = 1} at line(9)
 
-If variables of the same name exist in multiple scopes, the [[{expressions}|QS1-Expressions]] will take the first one it finds with the following preference: ocal-scope -> ... -> que-scope -> script-scope.
+If variables of the same name exist in multiple scopes, the [[{expressions}|QS1-Expressions]] will take the first one it finds with the following preference: local-scope -> ... -> que-scope -> script-scope.
 
 The variables inside the script-scope are accessible by all [[{expressions}|QS1-Expressions]] inside all ques (i.e. $HOUR, $MIN, $SEC, $MILLI).
 
@@ -48,7 +50,7 @@ All variables set by the user through a message-list like
 
     var 'name' 'value'
 
-need to be declared with &lt;[[var|QS1-var-cmd]]&gt; node inside the &lt;[[script|QS1-script-cmd]]&gt; node, otherwise they will be ignored.
+need to be declared with &lt;[[var|QS1-var-cmd]]&gt; node inside the &lt;[[script|QS1-script-cmd]]&gt; node, otherwise an error will be thrown.
 
 if a message list with more than three tokens is received, like
 
@@ -96,6 +98,18 @@ Variables generated inside the sub-node &lt;[[anim|QS1-anim-cmd]]&gt; belong to 
 - `a1.t1` and `a1.t2` for the &lt;[[que|QS1-que-cmd]]&gt; node. They can be accessed by the &lt;[[send|QS1-send-cmd]]&gt; cmnd outside the &lt;[[anim|QS1-anim-cmd]]&gt; node
 
 In order to make the values accessible for all the script, you can use the &lt;[[var|QS1-var-cmd]]&gt; cmnd. Please note though: if you want to make sure that all the current iterated values inside the &lt;[[anim|QS1-anim-cmd]]&gt; cmnd are passed on to a variable inside the &lt;[[script|QS1-script-cmd]]&gt;-scope, the &lt;[[expr|QS1-expr-cmd]]&gt; cmnd needs to be inside the &lt;[[anim|QS1-anim-cmd]]&gt; cmnd.
+
+## reference a expression to a variable:
+
+    <var name="variablename">{-> ARRAY(COS(alpha),sin(alpha),2)}</var>
+
+or
+
+    <expr>{variablename -> ARRAY(COS(alpha),sin(alpha),2)}</var>
+
+sets the reference to the [[{expr}|QS1-Expressions]] as its value.
+
+setting a reference to a variable will execute the expression each time the variable is used further along the code and returns the result of its evaluation. In a sense it is a definition of a function call that can be referenced by the variable.
 
 ### Note
 You can use the &lt;[[debugger|QS1-debugger-cmd]]&gt; node to see the current content of all the nodes. Important: if you place the &lt;[[debugger|QS1-debugger-cmd]]&gt; inside an animation node like &lt;[[anim|QS1-anim-cmd]]&gt; or &lt;[[while|QS1-while-cmd]]&gt; you will see different domains than if you place it outside of it.
