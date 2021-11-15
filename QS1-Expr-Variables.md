@@ -99,13 +99,13 @@ Variables generated inside the sub-node &lt;[[anim|QS1-anim-cmd]]&gt; belong to 
 
 In order to make the values accessible for all the script, you can use the &lt;[[var|QS1-var-cmd]]&gt; cmnd. Please note though: if you want to make sure that all the current iterated values inside the &lt;[[anim|QS1-anim-cmd]]&gt; cmnd are passed on to a variable inside the &lt;[[script|QS1-script-cmd]]&gt;-scope, the &lt;[[expr|QS1-expr-cmd]]&gt; cmnd needs to be inside the &lt;[[anim|QS1-anim-cmd]]&gt; cmnd.
 
-## reference a expression to a variable:
+## reference an expression to a variable:
 
-    <var name="variablename">{-> ARRAY(COS(alpha),sin(alpha),2)}</var>
+    <var name="circlePos">{-> ARRAY(COS(alpha),SIN(alpha),2)}</var>
 
 or
 
-    <expr>{variablename -> ARRAY(COS(alpha),sin(alpha),2)}</var>
+    <expr>{:circlePos -> ARRAY(COS(alpha),SIN(alpha),2)}</var>
 
 sets the reference to the [[{expr}|QS1-Expressions]] as its value.
 
