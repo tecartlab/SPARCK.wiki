@@ -8,7 +8,7 @@ assign an array to a variable:
 
     <var name="variablename">{ARRAY(0,0,0)}</var>
 
-reference an function to a variable:
+reference a expression to a variable:
 
     <var name="variablename">{-> ARRAY(COS(alpha),sin(alpha),2)}</var>
 
@@ -17,8 +17,8 @@ reference an function to a variable:
 * name = name of a variable inside the scope of the node
 
 ### Explained
-&lt;var&gt; instantiates a variable and sets either 
-  * the result of the [[{expr}|QS1-Expressions]] as its value
-  * the reference to the [[{expr}|QS1-Expressions]] as its value
+&lt;var&gt; instantiates a variable and either
+  * evaluates the [[{expr}|QS1-Expressions]] and sets the result as its value
+  * sets the reference to the [[{expr}|QS1-Expressions]] as its value
 
-setting a reference to a variable will execute the function each time the variable is used further along the code.
+setting a reference to a variable will execute the expression each time the variable is used further along the code and returns the result of its evaluation. In a sense it is a definition of a function call that can be referenced by the variable.
