@@ -20,7 +20,7 @@ follow the [[installation-instructions|Installation]] for flavor 2.
 
 ### Building for OSX
 
-The scripts numbers inside <SPARCK_REPO>/build/OSX folder correspond the the following steps:
+The scripts numbers inside <SPARCK_REPO>/sparck/build_app/OSX folder correspond the the following steps:
 
 0. Apply the new version and build number inside Eclipse.
    - navigate to src > com > tecartlab > sparck > misc > Versioner
@@ -100,7 +100,7 @@ The scripts numbers inside <SPARCK_REPO>/build/OSX folder correspond the the fol
 
 ### Building for WINDOWS
 
-The scripts numbers inside <SPARCK_REPO>/build/WIN correspond the the following steps:
+The scripts numbers inside <SPARCK_REPO>/sparck/build_app/WIN correspond the the following steps:
 
 0. Apply the new version and build number inside Eclipse. (If you haven't done it yet for OSX)
    - navigate to src > com > tecartlab > sparck > misc > Versioner
