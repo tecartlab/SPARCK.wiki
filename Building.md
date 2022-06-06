@@ -4,13 +4,21 @@
    - [[Setting Up Eclipse for SPARCK|Setting Up Eclipse for SPARCK]] to compile the java externals.
    - [[Compiling externals for Windows|Compiling externals for Windows]].
 
-# Building SPARCK application 
+# Building SPARCK
 
-clone this repo and follow the [[installation-instructions|Installation]] for flavor 2.
+recursive clone this repo to make sure you have the required sub-modules.
 
 Notice: This repo is using git LFS: https://www.atlassian.com/git/tutorials/git-lfs#installing-git-lfs
 
-## Building for OSX
+## Building c-externals
+
+from [commit](https://github.com/tecartlab/SPARCK/commit/14469c62b38dd69bb4cea50cc82410c57843ba21) onward, the c-externals are build via cmake. You can follow these [build instructions](https://github.com/Cycling74/max-sdk). . 
+
+## Building SPARCK application 
+
+follow the [[installation-instructions|Installation]] for flavor 2.
+
+### Building for OSX
 
 The scripts numbers inside <SPARCK_REPO>/build/OSX folder correspond the the following steps:
 
@@ -90,7 +98,7 @@ The scripts numbers inside <SPARCK_REPO>/build/OSX folder correspond the the fol
    - naming convention: **SPARCK_X.Y.Z_(bnn)_OSX.dmg.zip**
 9. upload the zip to the [server](https://github.com/tecartlab/SPARCK/releases).
 
-# Building for WINDOWS
+### Building for WINDOWS
 
 The scripts numbers inside <SPARCK_REPO>/build/WIN correspond the the following steps:
 
